@@ -1,4 +1,4 @@
-module github.com/petetechnology/go-mongo-soft-delete
+module github.com/Quartierkraft-GmbH/go-mongo-soft-delete
 
 go 1.24.0
 
