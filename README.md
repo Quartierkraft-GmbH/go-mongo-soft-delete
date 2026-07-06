@@ -5,7 +5,7 @@ A Go package that provides soft delete functionality for MongoDB collections usi
 ## Installation
 
 ```bash
-go get github.com/petetechnology/go-mongo-soft-delete
+go get github.com/Quartierkraft-GmbH/go-mongo-soft-delete
 ```
 
 ## Usage
@@ -14,7 +14,7 @@ go get github.com/petetechnology/go-mongo-soft-delete
 
 ```go
 import (
-    mongosoftdelete "github.com/petetechnology/go-mongo-soft-delete"
+    mongosoftdelete "github.com/Quartierkraft-GmbH/go-mongo-soft-delete"
     "go.mongodb.org/mongo-driver/v2/bson"
 )
 
